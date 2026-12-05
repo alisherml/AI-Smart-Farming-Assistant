@@ -1,0 +1,30 @@
+
+{
+  "sources": [
+    {
+      "name": "Punjab Agriculture - Crop Production",
+      "url": "https://www.agripunjab.gov.pk/crop-production",
+      "category": "crop_management"
+    },
+    {
+      "name": "Punjab Agriculture - Literature and Brochures",
+      "url": "https://agripunjab.gov.pk/pw_literature",
+      "category": "disease_and_pest_management"
+    },
+    {
+      "name": "Punjab Agriculture - Crop Details",
+      "url": "https://agripunjab.gov.pk/crs-crop-details",
+      "category": "crop_information"
+    },
+    {
+      "name": "PARC - Agricultural Research Programs",
+      "url": "https://www.parc.gov.pk/Detail/NTg3NzY1NzUtOTg4NC00ZmZkLWJmMzQtZmJjMzAzZmZhYjVk",
+      "category": "agricultural_research"
+    },
+    {
+      "name": "FAO - Plant Production Publications",
+      "url": "https://www.fao.org/plant-production-protection/resources/publications/en",
+      "category": "global_agriculture"
+    }
+  ]
+}
